@@ -1,5 +1,7 @@
 # **Uberização de Pet Services**
 
+![Black   White Simple Petshop Logo](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/b1585067-eb27-4bbb-8eba-d0242ecb06b1)
+
 Esse serviço seria para fazer um sistema que o cliente tem a opção de pedir um atendimento para cachorros em domicilio. Os serviços que seriam disponibilizados são: 
 * Pet Móvel, que faria serviço de banho e tosa no cachorro; 
 
