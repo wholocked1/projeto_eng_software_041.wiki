@@ -13,4 +13,8 @@ Para que o serviço seja requisitado, o usuário teria que realizar o cadastro d
 # **Nome dos integrantes do grupo:**
 > Ana Carolina Cogo Nami - 22.124.084-9
 
+> Gianluca Mariano Sobreiro - 22.122.011-4
+
 > Luiggi Paschoalini Garcia - 22.122.006-4
+
+> Pedro Augusto Bento Rocha - 22.122.028-8
