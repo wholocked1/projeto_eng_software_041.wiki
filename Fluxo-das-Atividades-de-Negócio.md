@@ -1,16 +1,13 @@
 # Solitação de Serviço
 ![Solicitação de Serviço drawio (1)](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/92382fb5-fc5a-40a7-94ef-41bad7c582ee)
 
-
-
 # Avaliação
-![Avaliação drawio](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/0563d5c3-6201-4b0b-8ef9-c854b00e7b14)
+![Avaliação drawio](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/c2b15d85-be60-4f96-8528-0cb5ce3d8685)
 
 # Pagamento e faturamento
 ![Pagamento e Faturamento drawio](https://github.com/wholocked1/projeto_eng_software_041/assets/161655348/803926e2-b1cc-45ff-be99-613344679188)
 
-
-
 # Cancelamento
-![Cancelamento drawio (1)](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/f3fb6a94-1a73-4d08-a0df-62bbb94190cb)
+![Cancelamento drawio (2)](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/a98466e1-59ed-40ad-89d0-b8f4f8b91023)
+
 
