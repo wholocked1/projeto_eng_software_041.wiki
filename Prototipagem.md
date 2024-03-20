@@ -30,15 +30,15 @@
 
 ## Visão do cliente
 
-![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/6006797c-e620-41dd-9d90-3a027dcab3e9)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/d3cff73e-a72f-4fd5-87e5-bf7439ee6b16)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/adac5f23-9f75-4fd4-b930-eef3564ab567)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/73608eef-add6-47e6-9721-9523a8c3f7ff)
 
 ## Visão do prestador de serviço
 
-![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/7f412153-1d07-4d4d-b3fc-495d9fd8e893)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/3c9b678b-8790-47c5-8541-10697cf79ea5)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/c28de3e5-9d9f-4142-9390-87a8969a8278)
-![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/c84897bb-e144-49c1-96b4-33b6f4f29d79)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/7378a58d-f5b4-4dad-a9c4-20d9864c5786)
 
 # Pagamento - feito por Pedro
 
@@ -63,14 +63,10 @@
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/f9b378e0-cc79-4425-850f-d641ed1379e0)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/797c982f-a07f-4be9-a424-01bf2729c272)
 
-
-
-
 ## Visão do prestador de serviço
 
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/28d980c0-07a5-4d70-8f31-371561da7436)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/deb25938-3857-44dd-a587-e4645dd51a54)
-
 
 ## Visão mutua (cliente e prestador de serviço)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/a5d76776-3838-41e6-be64-c8dc17228b72)
