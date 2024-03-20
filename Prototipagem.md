@@ -22,7 +22,7 @@
 
 ## Visão do cliente
 
-![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/83864d59-5357-4d5a-938d-d49713303ff0)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/ac8381c8-120c-4af4-81f7-79845182f348)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/56dd52b0-13b6-4520-9db5-4d92df331d0a)
 
 
