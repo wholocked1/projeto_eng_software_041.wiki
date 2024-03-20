@@ -26,3 +26,17 @@
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/56dd52b0-13b6-4520-9db5-4d92df331d0a)
 
 
+# Avaliação - feito por Gianluca
+
+## Visão do cliente
+
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/6006797c-e620-41dd-9d90-3a027dcab3e9)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/adac5f23-9f75-4fd4-b930-eef3564ab567)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/73608eef-add6-47e6-9721-9523a8c3f7ff)
+
+## Visão do prestador de serviço
+
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/7f412153-1d07-4d4d-b3fc-495d9fd8e893)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/c28de3e5-9d9f-4142-9390-87a8969a8278)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/c84897bb-e144-49c1-96b4-33b6f4f29d79)
+
