@@ -52,4 +52,28 @@
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/569aa4a7-0ade-4104-97db-091f16010e53)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/5b0fac23-e3e8-4c2c-b5e0-8c0932cfdf9e)
 
+# Cadastro - feito por Luiggi
+
+## Visão do cliente
+
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/74bfaa6a-e1fd-4b1c-b4cf-715fa9c42664)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/95ecf380-b53f-44de-bd5f-dd8f09effcc7)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/1b7f0d4e-ca50-4079-8c7f-f796ed0d985a)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/a4f01bfc-5d31-45ef-a848-4d9613a00d24)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/f9b378e0-cc79-4425-850f-d641ed1379e0)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/797c982f-a07f-4be9-a424-01bf2729c272)
+
+
+
+
+## Visão do prestador de serviço
+
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/28d980c0-07a5-4d70-8f31-371561da7436)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/deb25938-3857-44dd-a587-e4645dd51a54)
+
+
+## Visão mutua (cliente e prestador de serviço)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/a5d76776-3838-41e6-be64-c8dc17228b72)
+
+
 
