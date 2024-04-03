@@ -1,4 +1,4 @@
-**Funcionais:**
+# **Funcionais:**
 
 RF01 - Sistema deve mostrar uma tela inicial de login com a opção de cadastro;
 
@@ -73,3 +73,27 @@ RF36 - Sistema deve disponibilizar a opção de reembolso ou de crédito no app;
 RF37 - Sistema deve atualizar a avaliação do cliente depois de toda avaliação de prestador de serviço;
 
 RF38 - Sistema deve atualizar a avaliação do prestador de serviço depois de toda avaliação do cliente;
+
+# **Não funcionais (4 de qualidade de software; 3 de restrições técnicas):**
+
+RNF01 - Sistema deve guardar as especificações de cada um dos clientes;
+
+RNF02 - Sistema tem que mostrar se há prestadores disponíveis naquela área;
+
+RNF03 - Sistema tem que guardar as informações de login dos prestadores e dos clientes em um banco de dados;
+
+RNF04 - Sistema deve seguir LGPD (Lei Geral de Proteção de Dados);
+
+RNF05 - Sistema tem que ser seguro por meio de capchas no login e criptografias dos dados do cliente;
+
+RNF06 - Sistema deve estar disponível o dia inteiro durante toda a semana;
+
+RNF07 - Sistema deve, para atualizar a avaliação do cliente, fazer a média de todas avaliações feitas pelos prestadores de serviço;
+
+RNF08 - Sistema deve, para atualizar a avaliação do prestador de serviço, fazer a média de todas as avaliação feitas pelos clientes;
+
+RNF09 - Sistema deve dar opção de autenticação por biometria;
+
+RNF10 - Sistema deve usar a cloud da AWS para desenvolvimento da solução;
+
+RNF11 - Sistema deve usar o banco de dados Oracle;
