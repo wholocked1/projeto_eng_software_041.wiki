@@ -74,7 +74,7 @@ RF37 - Sistema deve atualizar a avaliação do cliente depois de toda avaliaçã
 
 RF38 - Sistema deve atualizar a avaliação do prestador de serviço depois de toda avaliação do cliente;
 
-# **Não funcionais (4 de qualidade de software; 3 de restrições técnicas):**
+# **Não funcionais:**
 
 RNF01 - Sistema deve guardar as especificações de cada um dos clientes;
 
