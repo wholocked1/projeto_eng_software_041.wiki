@@ -1,4 +1,4 @@
-Funcionais:
+**Funcionais:**
 
 RF01 - Sistema deve mostrar uma tela inicial de login com a opção de cadastro;
 
@@ -76,7 +76,7 @@ RF38 - Sistema deve atualizar a avaliação do prestador de serviço depois de t
 
 
 
-Não funcionais (4 de qualidade de software; 3 de restrições técnicas):
+**Não funcionais (4 de qualidade de software; 3 de restrições técnicas):**
 
 RNF01 - Sistema deve guardar as especificações de cada um dos clientes;
 
