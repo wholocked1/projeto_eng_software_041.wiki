@@ -74,8 +74,8 @@
 | **Pré-condição** | Serviço deve estar finalizado |
 | **Pós-condição** | A nota da pessoa é atualizada de acordo com a avaliação |
 | **Fluxo principal** | 1. A pessoa seleciona a opção de avaliar;<br>2. O sistema envia o formulário de avaliação;<br>3. A pessoa avalia conforme sua experiencia dando notas de 1 a 5;<br>4. A pessoa seleciona a opção de finalizar a avaliação;<br>5. Sistema valida as informações do formulário;<br>6. Sistema notifica a pessoa de que sua avaliação foi enviada;<br>7. Sistema atualiza a nota da pessoa de acordo com a avaliação; |
-| **Fluxo alternativo** |  |
-| **Fluxo de exceção** |  |
+| **Fluxo alternativo** | 1a1.1. A pessoa seleciona a opção de avaliar o aplicativo com uma nota entre 1 e 5;<br>1a1.2. O sistema retorna ao passo 1 do fluxo principal;<br><br>3a1.1. A pessoa preenche o comentário no campo indicado;<br>3a1.2. O sistema retorna ao passo 4 do fluxo principal; |
+| **Fluxo de exceção** | 5e1.1. O sistema notifica a pessoa de que um dos campos não foram avaliados;<br>5e1.2. O sistema retorna ao passo 2 do fluxo principal; |
 
 <br>
 
