@@ -11,6 +11,7 @@
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/1b7f0d4e-ca50-4079-8c7f-f796ed0d985a)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/a4f01bfc-5d31-45ef-a848-4d9613a00d24)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/f9b378e0-cc79-4425-850f-d641ed1379e0)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/e9d89767-cb01-49f1-a583-09d2d37ae96a)
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/797c982f-a07f-4be9-a424-01bf2729c272)
 
 ## Visão do prestador de serviço
@@ -19,7 +20,7 @@
 ![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/deb25938-3857-44dd-a587-e4645dd51a54)
 
 ## Visão mutua (cliente e prestador de serviço)
-![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/a5d76776-3838-41e6-be64-c8dc17228b72)
+![image](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/d04d4090-c7e2-484a-bb87-c2d0940abffd)
 
 # Cancelamento prévio - feito por Ana Carolina
 
