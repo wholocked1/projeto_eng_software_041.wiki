@@ -9,7 +9,7 @@ RF03 - Sistema deve que mostrar os serviços disponíveis (motor dog (banho e/ou
 RF04 - Sistema deve mostrar um formulário para cadastrar as informações do cachorro (Nome, cor, idade, raça, tamanho e informações adicionais) (cliente);<br><br>
 RF05 - Sistema deve exibir os prestadores disponíveis na região (cliente);
 
-RF06 - Sistema deve exibir as informações do cliente e do cachorro para o prestador disponível na região (prestador de serviço);
+RF06 - Sistema deve exibir as informações do cliente e do cachorro para o prestador disponível na região (prestador de serviço);<br><br>
 RF07 - Sistema deve dar opção de escolha de aceitação de serviço (prestador);
 
 RF08 - Sistema deve apresentar uma tela de chat de conversação entre cliente e prestador de serviço;
