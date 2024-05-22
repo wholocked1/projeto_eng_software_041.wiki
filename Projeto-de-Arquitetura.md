@@ -16,6 +16,9 @@
 
 # UC-07: Reportar serviço
 
+![UC-02 drawio (3)](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/cf793782-8302-4fba-96c6-b7a5f7bb2c53)
+
+
 
 
 
