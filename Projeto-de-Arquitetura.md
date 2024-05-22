@@ -10,3 +10,12 @@
 
 ![UC-02 drawio (1)](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/276df868-3fc7-4189-bb5d-2099073e259e)
 
+# UC-05: Pagar pagamento e UC-06: Avaliar serviço e aplicativo
+
+![UC-02 drawio (2)](https://github.com/wholocked1/projeto_eng_software_041/assets/127544304/faceb024-0a14-4236-94b6-b46c47ec50a5)
+
+# UC-07: Reportar serviço
+
+
+
+
